@@ -1,0 +1,32 @@
+# Media masters and generated binaries — never commit large media
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.flac
+*.zip
+*.psd
+*.ai
+*.aep
+*.blend
+
+# Render/intermediate output
+renders/
+exports/
+dist/
+build/
+out/
+
+# Dependencies and tool caches
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
