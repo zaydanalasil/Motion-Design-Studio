@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI wordmark explorations V1 (Phase 3, 2026-12-25). Three directions.
+     A Heritage Serif (Fraunces SemiBold caps) — RECOMMENDED, see framework S22.
+     B Modern Grotesque (Inter ExtraBold, wide tracking).
+     C Soft Lowercase (Fraunces Italic lowercase + droplet mark).
+     Editable text (not outlines); convert to outlines at production. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <title>HIBI wordmark directions V1</title>
+  <defs>
+    <path id="droplet" d="M0 -16 C8 -4 13 4 13 11 A13 13 0 1 1 -13 11 C-13 4 -8 -4 0 -16 Z"/>
+  </defs>
+  <rect x="0" y="0" width="960" height="580" fill="#F6F0E4"/>
+  <text x="48" y="52" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#221C1A">HIBI — WORDMARK DIRECTIONS (V1)</text>
+  <text x="48" y="74" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#5C554E">Direction A set in Fraunces · B in Inter · C in Fraunces Italic. Small-size test at right of each row.</text>
+
+  <!-- A -->
+  <text x="48" y="132" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#9E1B32">A — HERITAGE SERIF · RECOMMENDED</text>
+  <text x="48" y="218" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="104" letter-spacing="2" fill="#221C1A">HIBI</text>
+  <text x="640" y="196" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="28" letter-spacing="1" fill="#221C1A">HIBI</text>
+  <text x="640" y="218" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#5C554E">small-size test</text>
+  <text x="48" y="246" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#5C554E">Premium, editorial; strong at label size; pairs with the heritage story.</text>
+  <line x1="48" y1="272" x2="912" y2="272" stroke="#5C554E" stroke-width="1" opacity="0.4"/>
+
+  <!-- B -->
+  <text x="48" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#9E1B32">B — MODERN GROTESQUE</text>
+  <text x="48" y="404" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="88" letter-spacing="14" fill="#221C1A">HIBI</text>
+  <text x="640" y="382" font-family="Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="26" letter-spacing="4" fill="#221C1A">HIBI</text>
+  <text x="640" y="404" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#5C554E">small-size test</text>
+  <text x="48" y="432" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#5C554E">Clean and contemporary; safest legibility; least ownable character.</text>
+  <line x1="48" y1="458" x2="912" y2="458" stroke="#5C554E" stroke-width="1" opacity="0.4"/>
+
+  <!-- C -->
+  <text x="48" y="508" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#9E1B32">C — SOFT LOWERCASE</text>
+  <use href="#droplet" transform="translate(66 532) scale(0.9)" fill="#C0862B"/>
+  <text x="92" y="556" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="500" font-size="84" fill="#221C1A">hibi</text>
+  <text x="640" y="536" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="26" fill="#221C1A">hibi</text>
+  <text x="640" y="556" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#5C554E">small-size test</text>
+</svg>

@@ -1,19 +1,19 @@
 # Project Index — Motion Design Studio
 
 Single continuity record. Update this file in place; do not create duplicates.
-Last updated: **2026-12-25 (Phase 2 complete — HIBI research & concepts)**.
+Last updated: **2026-12-25 (Phase 3 complete — brief freeze & identity V1; awaiting §28 approvals)**.
 
 ## Current status
 
 | Item | Status |
 |---|---|
-| Phase | 2 — HIBI discovery, research & concept development ✅ complete (research/concept only — no media generated) |
+| Phase | 3 — HIBI brief freeze & visual identity V1 ✅ complete (awaiting user approvals; no media generated, no storyboard) |
 | Repository | GitHub `zaydanalasil/Motion-Design-Studio`, branch `arena/07115aa9-motion-design-studio` |
-| Code/assets | None yet (Phase 1–2 are documentation/research only; no media generated) |
-| Generated media | None (no video, audio or images generated in Phase 1 or Phase 2) |
+| Code/assets | SVG identity masters in `01_BRAND_PROJECTS/HIBI/identity/` (8 editable files); no media generated |
+| Generated media | None (no video, audio or images generated in Phases 1–3) |
 | Spending | $0 — no subscriptions, credits or purchases |
 | Drive production folder | `Motion Design Studio` — https://drive.google.com/drive/folders/1-eeJ4QHt2nYLaazoHRYQNDIpP4scpmMd |
-| Next phase | Phase 3 — HIBI brief freeze → visual identity v1 → storyboard → shot list → motion experiments (see framework §17) |
+| Next phase | Phase 4 — motion experiments + sound plan (only after framework §28 approvals) |
 
 ## Deliverables — Phase 1
 
@@ -34,7 +34,7 @@ Last updated: **2026-12-25 (Phase 2 complete — HIBI research & concepts)**.
 
 | Project | Type | Phase | Notes |
 |---|---|---|---|
-| HIBI | Fictional spec premium hibiscus sparkling beverage | Phase 2 complete — research, positioning, packaging, 3 routes, feasibility, scoring, recommendation in framework §8–17 | Recommended primary: Route 2 “Many Names, One Ruby” (kinetic typography), clear glass bottle hero pack; Route 1 “Ruby Ritual” strongest alternative. Not a real client; no health/medical/nutritional claims. |
+| HIBI | Fictional spec premium hibiscus sparkling beverage | Phase 3 complete — frozen brief, identity V1 (§18–28); STOPPED for approval | Route 2 “Many Names, One Ruby”; Fraunces+Inter (OFL); glass bottle SVG masters in `identity/`. Not a real client; no health/medical/nutritional claims. |
 
 ## Reusable components
 
@@ -53,23 +53,21 @@ they are proven in a real project.
 3. **Google Flow / OpenArt**: account access level, free-tier limits, credit
    costs, watermarks and commercial terms are **unverified** — no paid access,
    nothing tested. Registry entries must be filled from actual tests only.
-4. **Fonts**: no font licences/files selected yet; pick documented, legally
-   usable fonts in Phase 2 (see typography standards).
+4. **Fonts**: Fraunces + Inter selected; SIL OFL 1.1 licences verified from primary files (framework §21). Font *files* not yet obtained (production step in Phase 4); local rendering UNVERIFIED (not installed in sandbox).
 5. **Audio library/licensing**: no tracks selected; licensing must be recorded
    per track before use in any export.
-6. **Render/export tooling**: not chosen or tested yet (Phase 2 experiments).
+6. **Render/export tooling**: not chosen or tested yet. Phase 3 SVGs are XML-validated but could not be rendered in the sandbox (no SVG renderer installed) — render test is a Phase 4 task.
 
-## Next recommended actions (Phase 3 entry)
+## Next recommended actions (Phase 4 entry — after §28 approvals)
 
-1. Freeze the HIBI brief for Route 2 (objective, audience, ratios, closing
-   line, approvals) — framework §16–17.
-2. Visual identity v1: palette values, licensed font choices, bottle/wordmark
-   vector masters.
-3. Storyboard (template ready) → shot list; then code/SVG motion experiments
-   (kinetic-type timing prototype + droplet→petal transition test).
-4. Select and *test* the editor/compositor + render-capture route; optional
-   AI-background test for non-product elements only, if a genuinely free
-   tier is confirmed. Record results in the tool registry.
+1. **User approvals first:** closing line, cultural names/framing, palette,
+   typography, wordmark A, bottle, graphic language, motion principles
+   (framework §28).
+2. Motion experiments per §26 (kinetic-type timing + droplet/petal tests)
+   using the identity SVG masters; obtain Fraunces/Inter files officially,
+   convert wordmark to outlines, render-test all SVGs with correct fonts.
+3. Sound plan + licence log skeleton; select/test editor & render-capture route.
+4. Only then: storyboard → shot list (Phase 5). No production before that.
 5. Spot-test one representative production-size image upload to Drive before
    relying on Drive for image masters.
 
@@ -84,6 +82,19 @@ they are proven in a real project.
 - [x] Weighted scoring: Route 2 — 8.75/10 · Route 1 — 7.85/10 · Route 3 — 6.50/10 (framework §14)
 - [x] Recommendation + borrows + Phase 3 requirements (framework §15–17)
 - [x] No advertisement, storyboard, images, video or audio generated; $0 spent
+
+## Deliverables — Phase 3
+
+- [x] PR #2 merged to `main` (`7f7e940`, 2026-12-25)
+- [x] Frozen creative brief — “Many Names, One Ruby” (framework §18)
+- [x] Cultural naming verification + presentation rules (framework §19)
+- [x] Colour palette (2 alternatives explored; 9-colour final, contrast computed) (§20)
+- [x] Typography: Fraunces + Inter, SIL OFL 1.1 verified from licence files (§21)
+- [x] Wordmark: 3 directions explored, Direction A selected (§22)
+- [x] Graphic language: droplet / petal ring / orbit / ruby wipe (§23)
+- [x] SVG bottle master + flat bottle + label front (`identity/`, 8 files) (§24–25)
+- [x] Motion identity principles + honest quality review (§26–27)
+- [x] STOPPED at §28 approvals — no storyboard, shot list or media; $0 spent
 
 ## Decision summary
 

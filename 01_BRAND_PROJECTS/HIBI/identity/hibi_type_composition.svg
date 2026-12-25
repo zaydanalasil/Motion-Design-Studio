@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI typography-only composition V1 (Phase 3, 2026-12-25). Identity
+     application exploration for Route 2: local names of hibiscus drinks with
+     region context, converging on the HIBI wordmark. Names/contexts verified
+     Phase 3 (framework S19); preparations vary by place — see notes there. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <title>HIBI type composition V1 (exploration)</title>
+  <rect x="0" y="0" width="1080" height="1080" fill="#F6F0E4"/>
+  <text x="80" y="100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="5" fill="#9E1B32">ONE FLOWER — MANY NAMES</text>
+  <line x1="80" y1="126" x2="1000" y2="126" stroke="#C0862B" stroke-width="3"/>
+
+  <g font-family="Fraunces, Georgia, serif" font-weight="600" font-size="64" fill="#221C1A">
+    <text x="80" y="248">BISSAP</text>
+    <text x="80" y="356">ZOBO</text>
+    <text x="80" y="464">SOBOLO</text>
+    <text x="80" y="572">KARKADÉ</text>
+    <text x="80" y="680">SORREL</text>
+    <text x="80" y="788" font-size="52">AGUA DE JAMAICA</text>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="2" fill="#5C554E">
+    <text x="620" y="248">— SENEGAL &amp; WEST AFRICA</text>
+    <text x="620" y="356">— NIGERIA</text>
+    <text x="620" y="464">— GHANA</text>
+    <text x="620" y="572">— EGYPT &amp; SUDAN</text>
+    <text x="620" y="680">— JAMAICA &amp; CARIBBEAN</text>
+    <text x="620" y="788">— MEXICO</text>
+  </g>
+
+  <line x1="80" y1="852" x2="440" y2="852" stroke="#C0862B" stroke-width="3"/>
+  <text x="80" y="956" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="92" letter-spacing="2" fill="#9E1B32">HIBI</text>
+  <text x="520" y="956" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#5C554E">many names, one ruby</text>
+  <text x="80" y="1018" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#5C554E">Local preparations differ by place and recipe; names shown with region context (framework §19). HIBI is a fictional contemporary brand.</text>
+</svg>
