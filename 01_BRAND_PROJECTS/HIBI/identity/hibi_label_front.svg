@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI front label artwork V1 (Phase 3, 2026-12-25). Fictional concept copy only:
+     no regulatory information, no nutrition/health/ingredient claims about any
+     real product. Annotations at right explain the design decisions. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640">
+  <title>HIBI front label V1 — fictional concept artwork</title>
+  <defs>
+    <path id="droplet" d="M0 -16 C8 -4 13 4 13 11 A13 13 0 1 1 -13 11 C-13 4 -8 -4 0 -16 Z"/>
+  </defs>
+  <rect x="0" y="0" width="760" height="640" fill="#E9E2D2"/>
+
+  <g id="label-artwork">
+    <rect x="80" y="70" width="400" height="500" fill="#F6F0E4" stroke="#9E1B32" stroke-width="3"/>
+    <rect x="96" y="86" width="368" height="468" fill="none" stroke="#9E1B32" stroke-width="1.5" opacity="0.55"/>
+    <use href="#droplet" transform="translate(280 168) scale(1.6)" fill="#9E1B32"/>
+    <text x="280" y="252" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="21" letter-spacing="7" fill="#221C1A">HIBISCUS</text>
+    <line x1="180" y1="278" x2="380" y2="278" stroke="#C0862B" stroke-width="3"/>
+    <text x="280" y="382" text-anchor="middle" font-family="Fraunces, Georgia, serif"
+      font-weight="600" font-size="118" letter-spacing="2" fill="#9E1B32">HIBI</text>
+    <text x="280" y="430" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="17" letter-spacing="5" fill="#5C554E">SPARKLING DRINK</text>
+    <line x1="240" y1="462" x2="320" y2="462" stroke="#C0862B" stroke-width="3"/>
+    <text x="280" y="512" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="11" letter-spacing="2" fill="#5C554E">FICTIONAL CONCEPT</text>
+    <text x="280" y="532" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="11" letter-spacing="2" fill="#5C554E">NOT A REAL PRODUCT</text>
+  </g>
+
+  <g id="annotations" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#221C1A">
+    <text x="520" y="130">Wordmark — Fraunces SemiBold,</text>
+    <text x="520" y="150">ruby on cream (Direction A)</text>
+    <line x1="486" y1="330" x2="514" y2="330" stroke="#221C1A" stroke-width="1"/>
+    <text x="520" y="334">Gold rule — accent used</text>
+    <text x="520" y="354">sparingly, never for text</text>
+    <line x1="486" y1="380" x2="514" y2="380" stroke="#221C1A" stroke-width="1"/>
+    <text x="520" y="470">Fictional-copy marker makes</text>
+    <text x="520" y="490">the spec status explicit</text>
+    <text x="520" y="540" fill="#5C554E">No barcodes, nutrition or</text>
+    <text x="520" y="560" fill="#5C554E">regulatory copy invented.</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI brand title card V1 (Phase 3, 2026-12-25). Identity application only.
+     Deep ruby ground, cream wordmark (Direction A), gold rule, droplet mark. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <title>HIBI title card V1 (exploration)</title>
+  <defs>
+    <path id="droplet" d="M0 -16 C8 -4 13 4 13 11 A13 13 0 1 1 -13 11 C-13 4 -8 -4 0 -16 Z"/>
+  </defs>
+  <rect x="0" y="0" width="1080" height="1080" fill="#6E1224"/>
+  <g id="title-lockup">
+    <use href="#droplet" transform="translate(540 380) scale(2.2)" fill="#C0862B"/>
+    <text x="540" y="620" text-anchor="middle" font-family="Fraunces, Georgia, serif"
+      font-weight="600" font-size="170" letter-spacing="4" fill="#F6F0E4">HIBI</text>
+    <line x1="440" y1="664" x2="640" y2="664" stroke="#C0862B" stroke-width="4"/>
+    <text x="540" y="722" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="30" letter-spacing="10" fill="#F6F0E4">SPARKLING HIBISCUS</text>
+  </g>
+  <text x="540" y="1000" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+    font-size="17" letter-spacing="3" fill="#F6F0E4" opacity="0.65">FICTIONAL CONCEPT — PORTFOLIO SPEC PROJECT</text>
+</svg>

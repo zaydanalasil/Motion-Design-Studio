@@ -87,6 +87,33 @@ where the evidence is.
 - Boundaries held: no images/video/audio generated, no ad produced, no
   storyboard finalised, no spend, no new duplicate documents.
 
+## 2026-12-25 — Phase 2 merge + Phase 3: brief freeze & visual identity V1
+
+- PR #2 merged to `main` as `7f7e940` (2026-12-25T17:25Z); branch fast-forwarded;
+  current framework/index/log read in full before editing. Direction confirmed:
+  Route 2 “Many Names, One Ruby”.
+- **Brief frozen (§18):** fictional premium sparkling hibiscus drink; objective =
+  remember *HIBI + ruby*; recommended closing line “Many names, one ruby.”
+  (alternatives recorded). No taste/health/sugar/ingredient claims. 9:16-first.
+- **Culture (§19):** bissap/zobo/sobolo/karkadé/sorrel/agua-de-Jamaica verified
+  against Wikipedia + Serious Eats (2023) with region contexts; drinks explicitly
+  *not* treated as identical; presentation rules recorded (region descriptors,
+  no borrowed heritage, sources credited, speaker review still outstanding).
+- **Colour (§20):** two alternatives compared; final 9-colour palette with HEX/RGB
+  and computed WCAG contrast (Ink/Cream 14.81, Ruby/Cream 6.96, gold text prohibited).
+- **Typography (§21):** Fraunces (Undercase Type) + Inter (Rasmus Andersson);
+  SIL OFL 1.1 verified from the official licence files on google/fonts GitHub;
+  weights/axes verified on specimen pages. Font files not downloaded (Phase 4).
+- **Wordmark (§22):** A Heritage Serif / B Modern Grotesque / C Soft Lowercase
+  explored on one sheet; A selected pending approval.
+- **Bottle & applications (§23–25):** 8 editable SVGs in `01_BRAND_PROJECTS/HIBI/identity/`
+  (master with named groups, flat, label front, hero, title card, type composition,
+  graphic language, wordmark sheet). XML-validated; sandbox has no SVG renderer, so
+  no rendered visual inspection is claimed.
+- **Motion (§26) / quality (§27):** 8 principles with timing/easing/implementation/
+  difficulty/risk; honest 1–10 review (weakest: cultural review pending, local
+  render unverified). **STOPPED at §28 approvals — no storyboard/shot list/media.**
+
 ## Open items carried forward
 
 See “Unresolved issues” in [PROJECT_INDEX.md](PROJECT_INDEX.md): Drive binary

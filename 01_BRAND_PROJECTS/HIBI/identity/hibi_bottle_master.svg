@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI bottle master V1 (Phase 3, 2026-12-25). Fictional concept product.
+     Editable vector master for compositing/motion. Groups: cap, glass, liquid,
+     highlights, condensation, label, wordmark, decor. Palette: see framework S20.
+     Fonts: Fraunces (wordmark) + Inter (supporting) — SIL OFL 1.1, Google Fonts.
+     If fonts are unavailable the text falls back to system serif/sans; convert
+     wordmark to outlines at production. Label copy is fictional design copy,
+     not regulatory information. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" width="400" height="720">
+  <title>HIBI bottle master V1 — fictional concept</title>
+  <defs>
+    <linearGradient id="liquidGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E1224"/>
+      <stop offset="0.45" stop-color="#9E1B32"/>
+      <stop offset="0.62" stop-color="#C12740"/>
+      <stop offset="1" stop-color="#7A1226"/>
+    </linearGradient>
+    <path id="droplet" d="M0 -16 C8 -4 13 4 13 11 A13 13 0 1 1 -13 11 C-13 4 -8 -4 0 -16 Z"/>
+  </defs>
+
+  <!-- ===== LIQUID (drawn first, inside glass) ===== -->
+  <g id="liquid">
+    <path fill="url(#liquidGrad)" d="M116 300 V640 Q116 674 150 674 H250 Q284 674 284 640 V300 C284 268 272 254 256 240 C240 226 222 214 200 214 C178 214 160 226 144 240 C128 254 116 268 116 300 Z"/>
+  </g>
+
+  <!-- ===== GLASS SILHOUETTE ===== -->
+  <g id="glass">
+    <path fill="#FFFFFF" fill-opacity="0.10" stroke="#221C1A" stroke-opacity="0.45" stroke-width="2"
+      d="M172 94 H228 V132 C228 176 252 196 272 224 C286 244 296 258 296 292 V652 Q296 686 262 686 H138 Q104 686 104 652 V292 C104 258 114 244 128 224 C148 196 172 176 172 132 Z"/>
+  </g>
+
+  <!-- ===== HIGHLIGHTS (stylised, restrained) ===== -->
+  <g id="highlights" fill="#FFFFFF">
+    <ellipse cx="150" cy="390" rx="10" ry="118" opacity="0.30"/>
+    <ellipse cx="264" cy="330" rx="6" ry="58" opacity="0.18"/>
+    <path d="M186 150 C210 176 230 196 246 222" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.35" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== CONDENSATION (deterministic, placed on glass sides) ===== -->
+  <g id="condensation" fill="#FFFFFF" opacity="0.55">
+    <circle cx="132" cy="320" r="4"/><circle cx="150" cy="342" r="3"/>
+    <circle cx="262" cy="318" r="5"/><circle cx="278" cy="348" r="3"/>
+    <circle cx="128" cy="420" r="4"/><circle cx="142" cy="470" r="3"/>
+    <circle cx="272" cy="430" r="4"/><circle cx="258" cy="500" r="3"/>
+    <circle cx="134" cy="540" r="4"/><circle cx="270" cy="560" r="5"/>
+    <circle cx="150" cy="620" r="4"/><circle cx="200" cy="640" r="3"/>
+    <circle cx="244" cy="626" r="4"/><circle cx="178" cy="332" r="3"/>
+    <circle cx="222" cy="330" r="3"/><circle cx="118" cy="600" r="3"/>
+    <circle cx="284" cy="610" r="3"/>
+  </g>
+
+  <!-- ===== NECK BAND ===== -->
+  <g id="neckband">
+    <rect x="171" y="96" width="58" height="16" fill="#9E1B32"/>
+  </g>
+
+  <!-- ===== CAP ===== -->
+  <g id="cap">
+    <rect x="164" y="26" width="72" height="68" rx="10" fill="#22392B"/>
+    <g stroke="#F6F0E4" stroke-opacity="0.20" stroke-width="3">
+      <line x1="178" y1="36" x2="178" y2="72"/><line x1="191" y1="36" x2="191" y2="72"/>
+      <line x1="204" y1="36" x2="204" y2="72"/><line x1="217" y1="36" x2="217" y2="72"/>
+    </g>
+    <rect x="164" y="78" width="72" height="14" fill="#C0862B"/>
+    <rect x="164" y="52" width="72" height="3" fill="#F6F0E4" opacity="0.25"/>
+  </g>
+
+  <!-- ===== LABEL ===== -->
+  <g id="label">
+    <rect x="120" y="372" width="160" height="216" fill="#F6F0E4" stroke="#9E1B32" stroke-width="2"/>
+    <rect x="128" y="380" width="144" height="200" fill="none" stroke="#9E1B32" stroke-width="1" opacity="0.55"/>
+    <text x="200" y="434" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="11" letter-spacing="3" fill="#221C1A">HIBISCUS</text>
+    <line x1="162" y1="446" x2="238" y2="446" stroke="#C0862B" stroke-width="2"/>
+    <text x="200" y="500" text-anchor="middle" font-family="Fraunces, Georgia, serif"
+      font-weight="600" font-size="52" letter-spacing="1" fill="#9E1B32">HIBI</text>
+    <text x="200" y="526" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="9.5" letter-spacing="2.5" fill="#5C554E">SPARKLING DRINK</text>
+    <line x1="182" y1="542" x2="218" y2="542" stroke="#C0862B" stroke-width="2"/>
+    <text x="200" y="566" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="6.5" letter-spacing="1" fill="#5C554E">FICTIONAL CONCEPT</text>
+    <text x="200" y="578" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="6.5" letter-spacing="1" fill="#5C554E">NOT A REAL PRODUCT</text>
+  </g>
+
+  <!-- ===== WORDMARK GROUP (droplet + HIBI, for reuse) ===== -->
+  <g id="wordmark">
+    <use href="#droplet" transform="translate(200 408) scale(0.85)" fill="#9E1B32"/>
+  </g>
+
+  <!-- ===== DECOR ===== -->
+  <g id="decor">
+    <circle cx="200" cy="408" r="0" fill="none"/>
+  </g>
+</svg>

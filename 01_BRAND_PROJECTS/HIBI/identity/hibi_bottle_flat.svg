@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- HIBI flat bottle V1 (Phase 3, 2026-12-25). Fictional concept product.
+     Front-facing flat version for motion experiments: solid fills, no gradient,
+     minimal effects. Same proportions as hibi_bottle_master.svg. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 720" width="400" height="720">
+  <title>HIBI flat bottle V1 — fictional concept</title>
+  <defs>
+    <path id="droplet" d="M0 -16 C8 -4 13 4 13 11 A13 13 0 1 1 -13 11 C-13 4 -8 -4 0 -16 Z"/>
+  </defs>
+
+  <g id="liquid">
+    <path fill="#C12740" d="M116 300 V640 Q116 674 150 674 H250 Q284 674 284 640 V300 C284 268 272 254 256 240 C240 226 222 214 200 214 C178 214 160 226 144 240 C128 254 116 268 116 300 Z"/>
+  </g>
+
+  <g id="glass-outline">
+    <path fill="none" stroke="#221C1A" stroke-width="3"
+      d="M172 94 H228 V132 C228 176 252 196 272 224 C286 244 296 258 296 292 V652 Q296 686 262 686 H138 Q104 686 104 652 V292 C104 258 114 244 128 224 C148 196 172 176 172 132 Z"/>
+  </g>
+
+  <g id="highlight">
+    <ellipse cx="150" cy="390" rx="10" ry="118" fill="#FFFFFF" opacity="0.30"/>
+  </g>
+
+  <g id="cap">
+    <rect x="164" y="26" width="72" height="68" rx="10" fill="#22392B"/>
+    <rect x="164" y="78" width="72" height="14" fill="#C0862B"/>
+    <rect x="171" y="96" width="58" height="16" fill="#9E1B32"/>
+  </g>
+
+  <g id="label">
+    <rect x="120" y="372" width="160" height="216" fill="#F6F0E4" stroke="#9E1B32" stroke-width="2"/>
+    <use href="#droplet" transform="translate(200 408) scale(0.85)" fill="#9E1B32"/>
+    <text x="200" y="442" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="10" letter-spacing="3" fill="#221C1A">HIBISCUS</text>
+    <text x="200" y="498" text-anchor="middle" font-family="Fraunces, Georgia, serif"
+      font-weight="600" font-size="50" letter-spacing="1" fill="#9E1B32">HIBI</text>
+    <text x="200" y="524" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="9" letter-spacing="2.5" fill="#5C554E">SPARKLING DRINK</text>
+    <text x="200" y="568" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+      font-size="6.5" letter-spacing="1" fill="#5C554E">FICTIONAL CONCEPT</text>
+  </g>
+</svg>

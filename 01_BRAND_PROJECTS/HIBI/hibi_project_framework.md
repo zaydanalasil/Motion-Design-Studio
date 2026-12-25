@@ -5,11 +5,11 @@ created purely as a learning and portfolio-development spec project. It is not
 a real company, client or product. **No health, medical or nutritional claims**
 may be made about it, in any frame, caption or portfolio text.
 
-**Status: Phase 2 research complete (2026-12-25) — see §8–17. Primary
-direction recommended: Route 2 “Many Names, One Ruby” with a clear glass
-bottle hero pack (§15). The advertisement has not been generated, no
-storyboard exists and all creative direction remains subject to the brief
-freeze in §17.**
+**Status: Phase 3 complete (2026-12-25) — brief frozen & identity V1 in
+§18–28, STOPPED for approval (§28). Direction confirmed: Route 2 “Many
+Names, One Ruby”, clear glass bottle. The advertisement has not been
+generated, no storyboard or shot list exists, and no media was produced
+in Phase 3 (SVG identity masters only).**
 
 ## 1. Creative brief — open decisions (Phase 2 to resolve)
 
@@ -341,3 +341,234 @@ analysis, not retro-fitted to a preferred winner.
    AI background test (non-product elements); record everything in the
    tool registry. No other generation until shot list exists.
 6. Sound plan + licence log skeleton; QA per `00_SYSTEM/quality_control.md`.
+
+---
+
+# Phase 3 Findings (2026-12-25) — Brief Freeze & Visual Identity V1
+
+*Brief freeze + identity development only. No advertisement, storyboard,
+shot list, video or audio produced; nothing spent. Files this phase:
+`identity/` (§24–25). Status at end of phase: **STOP for approval (§28)** —
+storyboarding has not started, per instruction.*
+
+## 18. Frozen creative brief — “Many Names, One Ruby”
+
+### A. Brand & product definition
+- **HIBI** is a *fictional* premium sparkling hibiscus drink, created purely
+  as a learning/portfolio spec project. No real company, product or sale.
+- **Product character (design fiction, not claims):** a ruby-red sparkling
+  drink in a clear glass bottle; tart/floral taste *imagined* for the story
+  only — the advertisement makes **no** taste, ingredient, sugar, health,
+  “natural” or performance claims.
+- **Personality:** warm, confident, contemporary, quietly premium.
+- **Intended audience (creative definition, not market research):**
+  culturally curious younger adults who notice design and enjoy discovering
+  food/drink stories — the Phase 2 psychographic (“open to new experiences”).
+- **Positioning:** a contemporary brand *inspired by* the world's hibiscus
+  drinks; it borrows no heritage and represents no culture (§19 rules).
+- **Distinguishing qualities:** the many-names story, the single ruby colour,
+  kinetic typography as the hero motion, and a restrained botanical system.
+
+### B. Advertising objective
+- **Single objective:** make the viewer remember **HIBI + ruby colour**
+  together after one short viewing.
+- **Key takeaway:** “HIBI is the contemporary sparkling drink inspired by the
+  hibiscus drinks the world names so many ways.”
+- **Emotional response:** curiosity → rhythm/recognition → warm confidence.
+- **Communicated attributes (visual only):** ruby liquid, glass quality,
+  condensation/tactility, names + regions, one wordmark. No verbal claims.
+- **Desired action (fictional context):** brand recall and recognition —
+  “the ruby one called HIBI” — not purchase (there is no product).
+
+### C. Core message & closing lines
+- **Recommended central message:** *One flower, many names — one ruby drink:
+  HIBI.* (`Many names, one ruby.` as the closing line.)
+- Alternatives considered:
+  1. **“Many names, one ruby.” ★ recommended** — mirrors the name-convergence
+     climax exactly; short, ownable, works silent, claims nothing.
+  2. “One flower. Many names. HIBI.” — clearer, but longer and lists the
+     resolution before the convergence visual lands.
+  3. “Taste the colour.” — memorable but generic (usable by any drink);
+     rejected as the closer, kept only as a rejected option.
+- **Decision needed:** approval of line 1 (§28). Until approved it is a
+  recommendation, not a freeze-violating change.
+
+### Formats (working freeze, approval in §28)
+~15 s primary piece; **9:16 first** (social), 16:9 hero cut from the same
+masters. No people, no locations, no AI-generated packshots.
+
+## 19. Cultural naming verification
+
+Sources: *Hibiscus tea / Roselle juice* (Wikipedia) and *Serious Eats*,
+“The History of Hibiscus Drinks in the African Diaspora” (2023); diaspora
+names corroborated by the Alexandra Antoine hibiscus screenprint (Phase 2
+R9). Checked 2026-12-25. **The drinks are not identical**: recipes vary with
+spices, sweetness, serving temperature and occasion by place — the
+advertisement must never imply otherwise.
+
+| Display name | Language / context (verified) | Notes for use |
+|---|---|---|
+| **BISSAP** | Senegal (described as its national drink), Burkina Faso, Côte d'Ivoire, Guinea — West Africa | Usually served cold, sweetened; may take mint/ginger/pineapple |
+| **ZOBO** | Nigeria | Local preparations vary (ginger, cloves, nutmeg etc. reported) |
+| **SOBOLO** | Ghana (variant spelling “zobolo” also reported) | Chosen spelling: **SOBOLO** (most widely used form in sources) |
+| **KARKADÉ** | Egypt & Sudan (Arabic *karkadīh*); also Levant/Italy | Served hot or chilled; wedding/Ramadan contexts reported — do not stage rituals |
+| **SORREL** | Jamaica & wider Caribbean | Spiced versions common; Christmas tradition reported — no seasonal claims |
+| **AGUA DE JAMAICA** | Mexico (full form *agua de flor de Jamaica*) | One of the *aguas frescas*; chilled |
+
+**Presentation rules (binding for Phase 4):** (1) every name appears with its
+region descriptor; (2) copy never says the drinks are “the same” — framing is
+“one flower, many names, many recipes”; (3) HIBI is presented as a fictional
+contemporary brand *inspired by* these traditions, never as traditional or
+representative of any of them; (4) sources credited in portfolio notes;
+(5) no staged ceremonies, costumes, invented patterns or “tribal” decoration.
+All six names pass verification and are approved *for the brief* — final
+copy still requires user approval (§28) and, ideally, review by a
+knowledgeable speaker from the relevant cultures before any public portfolio
+release (not done in Phase 3; recorded honestly in §27).
+
+## 20. Colour system
+
+**Alternative explored — “Soda Pop”:** coral `#E4572E`, teal `#0F766E`, sunny
+cream `#FFE8B6`, navy ink `#14213D`. Rejected: teal fights ruby, reads as
+generic soda/energy codes, undermines premium restraint.
+**Chosen — Alternative A “Ruby & Botanical Dusk”** (below): ruby leads,
+deep botanical green supports, warm cream neutrals, one restrained gold accent.
+
+| Colour | HEX | RGB | Role | Why it belongs |
+|---|---|---|---|---|
+| HIBI Ruby | `#9E1B32` | 158, 27, 50 | **Primary** — wordmark, liquid mid, fields | The hibiscus-drink colour itself; deep, adult ruby |
+| Ruby Bright | `#C12740` | 193, 39, 64 | Liquid highlight, flat bottle | Reads as lit liquid in flat design |
+| Ruby Deep | `#6E1224` | 110, 18, 36 | Dark ruby grounds, liquid shadow | Premium depth without black muddiness |
+| Botanical | `#22392B` | 34, 57, 43 | **Secondary** — hero/title grounds, cap | Leaf-shadow counterweight to red; avoids “all red” |
+| Botanical Mid | `#556B4F` | 85, 107, 79 | Supporting shapes only | Softens green system at small usage |
+| Cream | `#F6F0E4` | 246, 240, 228 | **Light background**, label, type on dark | Warm paper neutral; makes ruby glow |
+| Ink | `#221C1A` | 34, 28, 26 | **Typography on light**, outlines | Warm black; softer than pure black |
+| Taupe (support text) | `#5C554E` | 92, 85, 78 | Secondary copy on cream | Warm grey keeps hierarchy calm |
+| Gold | `#C0862B` | 192, 134, 43 | **Accent only** — rules, droplet sparkle, cap band | Precious-metal hint; never text (see contrast) |
+
+**Contrast (computed WCAG ratios, Phase 3):** Ink/Cream **14.81** ·
+Ruby/Cream **6.96** · Cream/Ruby **6.96** · Cream/Botanical **10.96** ·
+Cream/Ruby Deep **10.42** · Taupe/Cream **6.46** — all pass AA for text.
+**Prohibited pairings:** Ruby on Botanical (1.57 — illegible); Gold as text
+on Cream (2.77) or Botanical (3.96) — gold is graphic-only.
+
+## 21. Typography system
+
+| | Primary display | Secondary/supporting |
+|---|---|---|
+| Typeface | **Fraunces** | **Inter** |
+| Foundry/designers | Undercase Type (with Phaedra Charles, Flavia Zimbardi) | Rasmus Andersson |
+| Official source | https://fonts.google.com/specimen/Fraunces | https://fonts.google.com/specimen/Inter |
+| Weights/styles (verified on specimen pages) | 100–900 × roman/italic; variable axes: optical size, wonk, softness, weight | 100–900 × roman/italic; variable optical size/weight |
+| Licence (verified from licence files) | **SIL Open Font License 1.1** — https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/OFL.txt (“Copyright 2018 The Fraunces Project Authors”) | **SIL OFL 1.1** — https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt (“Copyright 2020 The Inter Project Authors”) |
+| Permissions/restrictions | OFL: use, embed, redistribute, modify freely; must not sell font by itself; keep copyright+licence notices; no Reserved Font Names listed in the fetched licence header; documents made with it are not under OFL. | Same OFL terms. |
+| Role | Wordmark, display names, headlines (SemiBold 600 default; Italic for soft accents) | Labels, region descriptors, supporting/micro copy (400–800) |
+
+Rejected: Playfair Display (generic luxury cliché), Space Grotesk (tech
+voice, wrong register). **Hierarchy (at 1080-wide reference):** Wordmark
+Fraunces 600 (lockup size per layout) · Display names Fraunces 600,
+64–96 px, leading 1.05 · Support Inter 400/500, 18–22 px, tracking +2% ·
+Micro/labels Inter 500/600, 11–17 px, tracking +18–30% uppercase.
+**Status:** licences verified from primary files; font *files* not downloaded
+in Phase 3 (no binaries in Git) and local rendering is **UNVERIFIED** (fonts
+not installed in the sandbox — SVGs fall back to system serif/sans until
+production). Phase 4 step: obtain from Google Fonts officially, keep OFL
+notices, convert wordmark to outlines.
+
+## 22. Wordmark explorations → [identity/hibi_wordmarks.svg](identity/hibi_wordmarks.svg)
+
+| Direction | Construction | Strengths | Weaknesses |
+|---|---|---|---|
+| **A Heritage Serif ★ selected** | Fraunces SemiBold caps, tracking +2%, HIBI | Premium editorial character; distinctive at label size; fits the heritage story; works cream-on-dark and ruby-on-cream | Serif detail needs ≥ ~24 px; not custom-drawn (yet) |
+| B Modern Grotesque | Inter ExtraBold caps, tracking +14% | Safest small-size legibility; neutral | Generic; could belong to any tech/drink brand |
+| C Soft Lowercase | Fraunces Italic lowercase + gold droplet | Friendly, ownable droplet pairing | Italic lowercase weakens premium/archival tone; droplet alignment renderer-dependent |
+
+**Selected: A**, paired on the label with the ruby droplet above the
+wordmark (never replacing letters). Small-size tests are on the sheet.
+Production note: convert A to outlined paths once fonts are obtained;
+review optical size/wonk afterwards.
+
+## 23. Graphic language → [identity/hibi_graphic_language.svg](identity/hibi_graphic_language.svg)
+
+Four motifs only, reused everywhere: **Ruby Droplet** (signature +
+convergence point), **Petal Ring** (five-petal geometry; orbit behind hero
+product), **Orbit** (settled names ring the pack, one dot per name), **Ruby
+Wipe** (hard-edged, slightly curved field transition with deep-ruby shadow
+edge). Supporting devices: gold hairline rules, cream/botanical grounds.
+Prohibited: generic botanical clip-art, splash/particle systems, stacked
+gradients (single restrained liquid gradient only, in the bottle master),
+decorative patterns implying a specific culture.
+
+## 24. Bottle master (profile & files)
+
+Clear glass bottle, 400×720 master space: straight body (x 104–296),
+sloped shoulder to a 56-unit neck, short ruby neck band, botanical-green
+fluted cap with gold band. Liquid fills body+shoulder (ruby gradient in
+master; solid Ruby Bright in flat). Front label 160×216 units at
+y 372–588: droplet, “HIBISCUS”, gold rule, **HIBI** wordmark (Direction A,
+ruby), “SPARKLING DRINK”, gold rule, and the explicit fictional marker
+“FICTIONAL CONCEPT / NOT A REAL PRODUCT”. No volume, barcode, nutrition or
+regulatory copy invented — the marker distinguishes design fiction from any
+real label language. Files: [master](identity/hibi_bottle_master.svg)
+(groups: liquid, glass, highlights, condensation, neckband, cap, label,
+wordmark, decor) · [flat](identity/hibi_bottle_flat.svg) (motion experiments)
+· [label front](identity/hibi_label_front.svg).
+
+## 25. Identity applications (explorations, not ad scenes)
+
+[Hero composition](identity/hibi_hero_composition.svg) (flat bottle + petal
+ring + lockup on Botanical) · [Title card](identity/hibi_title_card.svg)
+(Deep Ruby ground, cream lockup) · [Type composition](identity/hibi_type_composition.svg)
+(names + regions converging to HIBI; demonstrates the Route 2 type system) ·
+[Label front](identity/hibi_label_front.svg) · wordmark & graphic sheets
+(§22–23). All editable SVG text/shapes; rendered-preview checking in this
+sandbox was **not possible** (no SVG renderer installed — files are
+XML-validated; visual QA is a Phase 4 experiment task).
+
+## 26. Motion identity principles (no storyboard yet)
+
+| Principle | Behaviour | Timing / easing | Implementation | Difficulty | Risk |
+|---|---|---|---|---|---|
+| Name entry | Rise 12 px + fade, one at a time | 320 ms, stagger 70 ms; ease-out `cubic-bezier(.16,1,.3,1)` | CSS/JS transforms on text layers | Easy | Clutter if tempo rushed — enforce beat grid |
+| Name beats | Small scale pop 0.97→1.015→1 on accent words | ~180 ms; follows music grid (Phase 4 sound) | JS rAF / CSS keyframes | Easy–Med | Mechanical feel; vary by word length |
+| Ruby wipe | Curved ruby field sweeps frame; deep edge trails | 450 ms; ease-in-out `(.65,0,.35,1)` | SVG path translate / HTML clip-path | Medium | Edge aliasing at export — render supersampled |
+| Droplet signature | Droplet drops 24 px, lands with 0.92 squash, settles | 260 ms; ease-in fall, soft settle | SVG/JS transform (graphic only) | Easy | Cartoonish if squash grows — cap it |
+| Petal unfurl | Ring petals rotate −10°→0 into place, clockwise stagger | 700 ms, stagger 40 ms; ease-out | SVG `<use>` rotate via JS | Medium | Muddy at small sizes; keep ring large/sparse |
+| Convergence | Names travel shallow arcs to orbit dots; droplet pulses at centre | 600 ms; ease-in-out | JS interpolation on transform | Medium–Hard | Paths crossing text — test in prototype |
+| Product reveal | Bottle rises 40 px as wipe edge passes; one highlight sweep | 800 ms; ease-out | Layered composite (masters) | Medium | Fake-looking highlight — single pass, low opacity |
+| Final hold | Lockup fully static ≥1.5 s; no secondary motion | — (sound carries rhythm) | Any | Easy | Dead frame without sound — resolve in Phase 4 sound plan |
+
+## 27. Quality & feasibility review (honest scores)
+
+| Criterion | Score | Honest note |
+|---|---|---|
+| Brand recognisability | 7 | Colour+droplet+names system is distinctive; wordmark is type-set, not custom-drawn |
+| Originality | 8 | Name-convergence device is ownable; droplet/petal motifs kept disciplined |
+| Typography quality | 8 | Fraunces/Inter pairing is strong; outline conversion pending |
+| Colour harmony | 8 | Contrast computed & passed; gold restraint rule must be enforced |
+| Product consistency | 8 | Fixed proportions in two masters; condensate/highlight differences managed by spec |
+| Scalability | 7 | Fully vector; microcopy must enforce minimum sizes (fictional marker first to drop at tiny renders) |
+| Motion potential | 9 | Type-led system is built for precise code motion (§26) |
+| Technical feasibility | 8 | SVG/HTML route sound; *local* font/render verification still UNVERIFIED |
+| Cultural accuracy | 7 | Names/sources checked and presentation rules set; **no knowledgeable-speaker review yet** — required before public release |
+| Portfolio suitability | 8 | Shows research, identity systems and restraint — the brief for Phase 4 |
+
+**Before identity approval:** user decisions (§28); Phase 4 must (a) obtain
+fonts officially + convert wordmark to outlines, (b) render-test all SVGs
+with correct fonts, (c) run the §26 motion prototype experiments, (d) seek
+cultural review of final copy if a knowledgeable reviewer is available.
+
+## 28. Outstanding decisions — APPROVAL REQUIRED (Phase 3 stops here)
+
+1. **Closing line:** approve “Many names, one ruby.” (recommended) or choose alt 2.
+2. **Cultural names & presentation:** approve the six names + region framing (§19 rules).
+3. **Colour palette:** approve Alternative A (§20) or redirect.
+4. **Typography:** approve Fraunces + Inter (§21).
+5. **Wordmark:** approve Direction A (§22) as the working wordmark.
+6. **Bottle design:** approve silhouette/cap/label copy incl. fictional marker (§24).
+7. **Graphic language:** approve the four-motif system (§23).
+8. **Motion identity:** approve §26 principles/timings as Phase 4 prototype targets.
+
+*Deliberately not done: storyboard, shot list, advertisement scenes, video,
+audio, compositing. Next step is Phase 4 (motion experiments + sound plan)
+only after the above approvals.*
