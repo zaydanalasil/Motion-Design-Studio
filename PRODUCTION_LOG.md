@@ -55,6 +55,38 @@ where the evidence is.
 - Verification: internal links, index, this log, Drive locations, git status
   and diff checked before commit (see Phase 1 final report).
 
+## 2026-12-25 — Phase 1 merge + Phase 2: HIBI discovery, research & concepts
+
+- PR #1 merged to `main` as `fdc82da` (2026-12-25T17:18Z); local branch
+  fast-forwarded. Phase 2 worked from the merged state; existing framework,
+  index and log were read first and updated in place (no duplicates created).
+- Research: Behance/Vimeo/studio/campaign sources fetched directly. Nine
+  references recorded in the HIBI framework §9 (PrePost 3D Poppi Cans & Ghia
+  spec work, OSHEE Sparkling, 3EP FANTA promo, Fromsquare MyAqua, Buff Motion
+  Fresco, AHA & Spindrift campaign reporting, hibiscus-drink cultural
+  grounding). Creator-reported claims kept separate from page-observed
+  content; nothing invented. Links + notes only — no media downloaded.
+- Positioning: four hypotheses compared (framework §10); strongest motion
+  potential = contemporary global-hibiscus identity fused with premium
+  restraint. No health/sugar/natural claims made; research labelled informal.
+- Packaging: can vs clear glass bottle vs premium plastic compared across
+  nine criteria (framework §11). Clear glass bottle recommended as hero pack
+  (visible ruby liquid, legible flat label, premium silhouette), with the
+  consistency risk handled by one designed vector master.
+- Concepts: three distinct routes developed (framework §12) — “Ruby Ritual”
+  (premium still-life), “Many Names, One Ruby” (heritage kinetic typography),
+  “Pop! Metamorphosis” (playful loops). Beats outlined only; no storyboard.
+- Feasibility: eight production methods compared under $0/free-tier
+  constraints (framework §13); hybrid 2.5D SVG/HTML + compositing recommended;
+  pure AI video rejected as primary route.
+- Scoring: weighted model applied transparently (framework §14):
+  Route 2 — 8.75/10, Route 1 — 7.85/10, Route 3 — 6.50/10.
+- Recommendation: Route 2 primary; Route 1 strongest alternative; defined
+  borrows from each (framework §15). Outstanding decisions and Phase 3
+  requirements recorded (§16–17).
+- Boundaries held: no images/video/audio generated, no ad produced, no
+  storyboard finalised, no spend, no new duplicate documents.
+
 ## Open items carried forward
 
 See “Unresolved issues” in [PROJECT_INDEX.md](PROJECT_INDEX.md): Drive binary
